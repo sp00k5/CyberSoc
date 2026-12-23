@@ -1,5 +1,6 @@
 # picoCTF 2018
 Official WriteUps = https://ctftime.org/event/681
+Reddit Walkthrough = https://www.reddit.com/r/codes/comments/70daux/rsa_with_a_weak_key_can_you_crack_it
 
 ## Super Safe RSA 2
 openssl rsa -pubin -in pubkey.pem -text -noout
